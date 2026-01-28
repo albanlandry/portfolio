@@ -399,7 +399,7 @@ export default function DevOpsPortfolio() {
                   </div>
                 </a>
                 <a 
-                  href="https://github.com/yourusername"
+                  href="https://github.com/albanlandry"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex items-center gap-3 p-4 border-2 border-green-500/50 hover:border-green-400 hover:bg-green-400/10 transition-all group"
@@ -407,11 +407,11 @@ export default function DevOpsPortfolio() {
                   <Github className="text-green-400 group-hover:scale-110 transition-transform" />
                   <div>
                     <div className="text-xs text-green-500 uppercase">GitHub</div>
-                    <div className="text-sm">@yourusername</div>
+                    <div className="text-sm">@albanlandry</div>
                   </div>
                 </a>
                 <a 
-                  href="https://linkedin.com/in/yourprofile"
+                  href="https://linkedin.com/in/alban-landry-moungala-430503105"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex items-center gap-3 p-4 border-2 border-green-500/50 hover:border-green-400 hover:bg-green-400/10 transition-all group"
@@ -419,7 +419,7 @@ export default function DevOpsPortfolio() {
                   <Linkedin className="text-green-400 group-hover:scale-110 transition-transform" />
                   <div>
                     <div className="text-xs text-green-500 uppercase">LinkedIn</div>
-                    <div className="text-sm">Alban Landry MOUNGALA</div>
+                    <div className="text-sm">Alban Landry</div>
                   </div>
                 </a>
               </div>
