@@ -419,7 +419,7 @@ export default function DevOpsPortfolio() {
                   <Linkedin className="text-green-400 group-hover:scale-110 transition-transform" />
                   <div>
                     <div className="text-xs text-green-500 uppercase">LinkedIn</div>
-                    <div className="text-sm">Alban Landry</div>
+                    <div className="text-sm">Alban Landry MOUNGALA</div>
                   </div>
                 </a>
               </div>
